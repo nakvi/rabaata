@@ -3,17 +3,19 @@
   "version": "3.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "npm run validate:data && next build",
+    "dev": "node init && next dev",
+    "build": "node init && npm run validate:data && next build",
     "typecheck": "tsc --noEmit",
     "validate:data": "node scripts/validate-data.mjs",
     "test": "node --experimental-strip-types --test scripts/filters.test.mjs"
   },
   "dependencies": {
+    "dotenv": "^8.2.0",
+    "lucide-react": "^0.468.0",
     "next": "16.4.4",
+    "node-fetch": "^3.3.2",
     "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "lucide-react": "^0.468.0"
+    "react-dom": "19.2.0"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
